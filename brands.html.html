@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器人之家 - 品牌大全</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* 此处复用首页的全局样式，仅添加品牌页专用样式 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: #f9fafc; color: #1e293b; line-height: 1.5; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid #e9eef2; flex-wrap: wrap; }
+        .logo { font-size: 1.8rem; font-weight: 700; background: linear-gradient(135deg, #2563eb, #1e40af); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -0.5px; }
+        .logo i { background: none; -webkit-text-fill-color: #2563eb; margin-right: 4px; }
+        .nav-links { display: flex; gap: 32px; font-weight: 500; }
+        .nav-links a { text-decoration: none; color: #334155; transition: color 0.2s; font-size: 1rem; }
+        .nav-links a:hover { color: #2563eb; }
+        .page-header { padding: 40px 0 20px; text-align: center; }
+        .page-header h1 { font-size: 2.5rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; }
+        .page-header p { color: #475569; max-width: 600px; margin: 0 auto; }
+        /* 品牌网格扩展样式 */
+        .brand-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 30px; margin: 40px 0;
+        }
+        .brand-card {
+            background: white; border-radius: 20px; padding: 24px 16px;
+            text-align: center; box-shadow: 0 10px 25px -8px rgba(0,0,0,0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #f0f4f9;
+        }
+        .brand-card:hover { transform: translateY(-5px); box-shadow: 0 20px 30px -10px rgba(37,99,235,0.15); border-color: #2563eb; }
+        .brand-logo {
+            width: 100px; height: 100px; margin: 0 auto 16px;
+            background: linear-gradient(145deg, #eef4ff, #ffffff);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 2.8rem; font-weight: 700; color: #1e293b;
+            border: 2px solid #2563eb30;
+        }
+        .brand-card h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 6px; }
+        .brand-info {
+            font-size: 0.9rem; color: #475569; margin: 8px 0;
+            display: flex; flex-direction: column; gap: 4px;
+        }
+        .brand-info span { background: #f1f5f9; padding: 3px 8px; border-radius: 20px; display: inline-block; margin: 2px; }
+        .brand-desc { color: #64748b; font-size: 0.9rem; margin-top: 10px; }
+        footer { background: #ffffff; border-top: 1px solid #e2e8f0; padding: 40px 0; margin-top: 70px; color: #475569; }
+        .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        .footer-logo { font-weight: 700; font-size: 1.5rem; color: #1e293b; }
+        .footer-links { display: flex; gap: 36px; }
+        .footer-links a { text-decoration: none; color: #475569; }
+        .footer-links a:hover { color: #2563eb; }
+        .copyright { font-size: 0.9rem; margin-top: 20px; text-align: center; width: 100%; color: #94a3b8; }
+        @media (max-width: 640px) {
+            .navbar { flex-direction: column; gap: 15px; }
+            .nav-links { gap: 20px; flex-wrap: wrap; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo"><i class="fas fa-robot"></i> 机器人之家</div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="brands.html">品牌</a>
+                <a href="products.html">产品</a>
+                <a href="finance.html">融资</a>
+                <a href="news.html">资讯</a>
+            </div>
+        </nav>
+
+        <div class="page-header">
+            <h1>国内机器人品牌大全</h1>
+            <p>收录超过50家优秀机器人企业，持续更新中</p>
+        </div>
+
+        <!-- 品牌网格 (带简介) -->
+        <div class="brand-grid">
+            <!-- 品牌卡片示例 (可继续添加) -->
+            <div class="brand-card">
+                <div class="brand-logo">优</div>
+                <h3>优必选</h3>
+                <div class="brand-info"><span>深圳</span><span>2012年</span></div>
+                <div class="brand-desc">人形机器人领导企业，Walker系列</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">大</div>
+                <h3>大疆</h3>
+                <div class="brand-info"><span>深圳</span><span>2006年</span></div>
+                <div class="brand-desc">全球无人机霸主，拓展机器人教育</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">科</div>
+                <h3>科沃斯</h3>
+                <div class="brand-info"><span>苏州</span><span>1998年</span></div>
+                <div class="brand-desc">家用服务机器人龙头，地宝系列</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">傅</div>
+                <h3>傅利叶智能</h3>
+                <div class="brand-info"><span>上海</span><span>2015年</span></div>
+                <div class="brand-desc">康复机器人，外骨骼技术</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">宇</div>
+                <h3>宇树科技</h3>
+                <div class="brand-info"><span>杭州</span><span>2016年</span></div>
+                <div class="brand-desc">四足机器人、人形机器人H1</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">云</div>
+                <h3>云深处</h3>
+                <div class="brand-info"><span>杭州</span><span>2017年</span></div>
+                <div class="brand-desc">工业级四足机器人，绝影系列</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">追</div>
+                <h3>追觅</h3>
+                <div class="brand-info"><span>苏州</span><span>2015年</span></div>
+                <div class="brand-desc">智能清洁机器人，高速数字马达</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">猎</div>
+                <h3>猎户星空</h3>
+                <div class="brand-info"><span>北京</span><span>2016年</span></div>
+                <div class="brand-desc">服务机器人，豹小秘系列</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">达</div>
+                <h3>达闼</h3>
+                <div class="brand-info"><span>上海</span><span>2015年</span></div>
+                <div class="brand-desc">云端机器人，Ginger系列</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">埃</div>
+                <h3>埃斯顿</h3>
+                <div class="brand-info"><span>南京</span><span>1993年</span></div>
+                <div class="brand-desc">工业机器人，自动化核心部件</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">新</div>
+                <h3>新松</h3>
+                <div class="brand-info"><span>沈阳</span><span>2000年</span></div>
+                <div class="brand-desc">中国机器人产业先驱，全品类</div>
+            </div>
+            <div class="brand-card">
+                <div class="brand-logo">节</div>
+                <h3>节卡</h3>
+                <div class="brand-info"><span>上海</span><span>2014年</span></div>
+                <div class="brand-desc">协作机器人，JAKA系列</div>
+            </div>
+            <!-- 可以继续添加更多品牌 -->
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><i class="fas fa-robot" style="color: #2563eb;"></i> 机器人之家</div>
+                <div class="footer-links">
+                    <a href="#">关于我们</a>
+                    <a href="#">品牌入驻</a>
+                    <a href="#">商务合作</a>
+                    <a href="#">联系我们</a>
+                </div>
+            </div>
+            <div class="copyright">© 2025 机器人之家 · 品牌数据仅供参考</div>
+        </div>
+    </footer>
+</body>
+</html>
